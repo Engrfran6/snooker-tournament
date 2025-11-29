@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/opay/create/route.js")
+R.c("server/chunks/8d59c_next_d6d03d58._.js")
+R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_7e8f41ca._.js")
+R.c("server/chunks/8d59c_axios_lib_de3dcced._.js")
+R.c("server/chunks/8d59c_mime-db_72dbd8f0._.js")
+R.c("server/chunks/_cde84999._.js")
+R.c("server/chunks/[root-of-the-server]__8b36ef94._.js")
+R.c("server/chunks/89795__next-internal_server_app_api_opay_create_route_actions_6d036faf.js")
+R.m("[project]/Downloads/snooker-tournament-app/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Downloads/snooker-tournament-app/app/api/opay/create/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/Downloads/snooker-tournament-app/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Downloads/snooker-tournament-app/app/api/opay/create/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

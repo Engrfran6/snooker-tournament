@@ -1,0 +1,50 @@
+{
+  "node": {
+    "40165bf086d3a69eb851cd756e78d0ae480e5f7e5b": {
+      "workers": {
+        "app/tournament/[id]/payment/page": {
+          "moduleId": "[project]/Downloads/snooker-tournament-app/.next-internal/server/app/tournament/[id]/payment/page/actions.js { ACTIONS_MODULE0 => \"[project]/Downloads/snooker-tournament-app/lib/actions/payments.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/Downloads/snooker-tournament-app/lib/actions/players.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/Downloads/snooker-tournament-app/lib/actions/tournaments.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPaymentByPlayerId",
+          "filename": "Downloads/snooker-tournament-app/lib/actions/payments.ts"
+        }
+      },
+      "layer": {
+        "app/tournament/[id]/payment/page": "action-browser"
+      },
+      "exportedName": "getPaymentByPlayerId",
+      "filename": "Downloads/snooker-tournament-app/lib/actions/payments.ts"
+    },
+    "406855f40758e2e6a4812448501c2f49bb75c795b7": {
+      "workers": {
+        "app/tournament/[id]/payment/page": {
+          "moduleId": "[project]/Downloads/snooker-tournament-app/.next-internal/server/app/tournament/[id]/payment/page/actions.js { ACTIONS_MODULE0 => \"[project]/Downloads/snooker-tournament-app/lib/actions/payments.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/Downloads/snooker-tournament-app/lib/actions/players.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/Downloads/snooker-tournament-app/lib/actions/tournaments.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getPlayer",
+          "filename": "Downloads/snooker-tournament-app/lib/actions/players.ts"
+        }
+      },
+      "layer": {
+        "app/tournament/[id]/payment/page": "action-browser"
+      },
+      "exportedName": "getPlayer",
+      "filename": "Downloads/snooker-tournament-app/lib/actions/players.ts"
+    },
+    "40df071543851b256c3b038dc365438bdc8717b2bd": {
+      "workers": {
+        "app/tournament/[id]/payment/page": {
+          "moduleId": "[project]/Downloads/snooker-tournament-app/.next-internal/server/app/tournament/[id]/payment/page/actions.js { ACTIONS_MODULE0 => \"[project]/Downloads/snooker-tournament-app/lib/actions/payments.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/Downloads/snooker-tournament-app/lib/actions/players.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/Downloads/snooker-tournament-app/lib/actions/tournaments.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTournament",
+          "filename": "Downloads/snooker-tournament-app/lib/actions/tournaments.ts"
+        }
+      },
+      "layer": {
+        "app/tournament/[id]/payment/page": "action-browser"
+      },
+      "exportedName": "getTournament",
+      "filename": "Downloads/snooker-tournament-app/lib/actions/tournaments.ts"
+    }
+  },
+  "edge": {}
+}

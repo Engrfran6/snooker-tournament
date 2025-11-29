@@ -1,0 +1,3 @@
+{
+  "/tournament/[id]/select-number/page": "app/tournament/[id]/select-number/page.js"
+}

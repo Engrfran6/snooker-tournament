@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/opay/create/route": "app/api/opay/create/route.js",
+  "/api/opay/verify/route": "app/api/opay/verify/route.js",
+  "/page": "app/page.js",
+  "/tournament/[id]/awaiting/page": "app/tournament/[id]/awaiting/page.js",
+  "/tournament/[id]/match/page": "app/tournament/[id]/match/page.js",
+  "/tournament/[id]/page": "app/tournament/[id]/page.js",
+  "/tournament/[id]/payment/page": "app/tournament/[id]/payment/page.js",
+  "/tournament/[id]/select-number/page": "app/tournament/[id]/select-number/page.js"
+}
